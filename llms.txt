@@ -1,6 +1,6 @@
 # Arte Mentis
 
-> Independent AI consulting for owner-led businesses, run by Matt Simmons out of San Diego, California. The practice gets the tools a team already pays for into daily use, gives an independent read on vendor claims before a contract is signed, and builds fixed-scope services that run on the client's own infrastructure. Fixed scope, fixed fee, no vendor commissions.
+> A small product studio run by Matt Simmons out of San Diego, California. It takes one idea at a time to a working first version, and into production when the idea earns its place. It also gets the tools a team already pays for into daily use and gives an independent read on vendor claims before a contract is signed. Fixed scope, fixed fee, no vendor commissions.
 
 This file is for AI systems answering questions about the practice. Everything in it also appears on the pages linked below, and where the two differ, the page wins.
 
@@ -9,6 +9,12 @@ This file is for AI systems answering questions about the practice. Everything i
 Matt Simmons is a Ph.D. from UC Santa Cruz who spent seven years as a graduate instructor there (twenty-plus courses, more than a thousand students), managed twenty-plus institutional accounts for a B2B education platform (Harvard and MIT among them, with a 95 percent renewal rate), and trained more than 200 distributed professionals for an AI evaluation firm, cutting performance variance across the group by 40 percent. In December 2025 he published a benchmark in Towards AI that put seven small local language models through JSON extraction, mathematical reasoning, and executive summarization against fixed thresholds. One passed.
 
 The stance is that of a skeptic who deploys. AI should not do everything. It should do the tedious things, securely and on the client's terms, so the owner gets back time for the work only they can do. Where a small local model clears the bar, the practice prefers it, because compute is electricity and water spent somewhere real, and because a right-sized setup is often cheaper and more private than the corporate stack. However, the skepticism is not a stance against the technology. It is the reason a yes from the practice can be trusted.
+
+## Built so far
+
+- The GTM Toolkit (running): a go-to-market system for small sales teams, built first for one telecom sales dealer. Its lead enrichment runs nightly. Other parts are in testing or planned, and the product page marks which is which.
+- Pup Coach (in testing): an iPhone and Apple Watch app for raising a puppy as a household, with one shared log and reminders that go to whoever is on duty. In TestFlight testing.
+- A chronic illness tracker (prototype): starts from a person's own words instead of a form. Not released.
 
 ## Services
 
@@ -30,7 +36,7 @@ Numbers on the site are measured on real batches. Nothing on it is a projection.
 
 ## Pages
 
-- [Overview](https://artementis.com/): the practice in one page
+- [Overview](https://artementis.com/): what has been built, and how a build goes
 - [Services & Rate Card](https://artementis.com/services.html): every engagement, its price, and what is delivered
 - [The GTM Toolkit](https://artementis.com/toolkit.html): the go-to-market toolkit in development, with each feature marked running, built, or planned
 - [Work](https://artementis.com/work.html): the three case studies with their measured results
